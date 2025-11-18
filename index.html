@@ -2,401 +2,409 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8" />
-  <title>Михаил Сорокин — технический специалист онлайн-школ</title>
+  <title>Михаил Сорокин — техническое сопровождение онлайн-школ</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta
     name="description"
-    content="Технический специалист онлайн-школ: GetCourse, Tilda, чат-боты, интеграции, аналитика. Настройка воронок, личных кабинетов и техпроцессов."
+    content="Михаил Сорокин — техническое сопровождение онлайн-школ и запусков: GetCourse, Tilda, чат-боты, интеграции, аналитика. От идеи до работающей системы."
   />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
-<div class="ms-techsite">
+<div class="ms-page">
 
-  <!-- ШАПКА -->
+  <!-- HEADER -->
   <header class="ms-header">
     <div class="ms-container ms-header__inner">
-      <div class="ms-logo">
-        <span class="ms-logo__mark"></span>
-        <span class="ms-logo__text">Михаил Сорокин</span>
-        <span class="ms-logo__sub">технический специалист онлайн-школ</span>
-      </div>
+      <a href="#top" class="ms-logo">
+        <div class="ms-logo__badge">
+          <span class="ms-logo__dot"></span>
+          <span class="ms-logo__wave"></span>
+        </div>
+        <div class="ms-logo__textblock">
+          <span class="ms-logo__title">Михаил Сорокин</span>
+          <span class="ms-logo__subtitle">техническое сопровождение онлайн-школ</span>
+        </div>
+      </a>
+
+      <input type="checkbox" id="ms-nav-toggle" class="ms-nav-toggle" />
+      <label for="ms-nav-toggle" class="ms-nav-toggle__btn">
+        <span></span><span></span>
+      </label>
 
       <nav class="ms-nav">
-        <a href="#services" class="ms-nav__link">Услуги</a>
-        <a href="#cases" class="ms-nav__link">Кейсы</a>
+        <a href="#services" class="ms-nav__link">Сопровождение</a>
+        <a href="#cases" class="ms-nav__link">Проекты</a>
+        <a href="#skills" class="ms-nav__link">Стек</a>
         <a href="#process" class="ms-nav__link">Как работаю</a>
-        <a href="#formats" class="ms-nav__link">Форматы работы</a>
         <a href="#contacts" class="ms-nav__link ms-nav__link--accent">Связаться</a>
       </nav>
     </div>
   </header>
 
   <!-- HERO -->
-  <section class="ms-hero">
-    <div class="ms-container ms-hero__inner">
-      <div class="ms-hero__content">
-        <div class="ms-badge">5,5 лет в технической поддержке онлайн-школ</div>
-        <h1 class="ms-hero__title">
-          Технический специалист <span>для онлайн-школ и инфобизнеса</span>
-        </h1>
-        <p class="ms-hero__subtitle">
-          Беру на себя технику: GetCourse, Tilda, чат-боты, интеграции и аналитика —
-          чтобы вы занимались продуктом и продажами, а не «разбирались в настройках».
-        </p>
-        <ul class="ms-hero__list">
-          <li>Настройка и поддержка воронок на GetCourse</li>
-          <li>Чат-боты (Telegram / WhatsApp) под ваши сценарии</li>
-          <li>Кастомизация кабинетов и страниц через HTML/CSS/JS</li>
-          <li>Интеграции и отчётность для руководителя</li>
-        </ul>
+  <main id="top">
+    <section class="ms-hero">
+      <div class="ms-container ms-hero__inner">
+        <div class="ms-hero__content">
+          <div class="ms-hero__label-row">
+            <div class="ms-pill ms-pill--soft">
+              5,5+ лет в техническом сопровождении онлайн-школ
+            </div>
+            <div class="ms-pill ms-pill--outline">
+              2 года — руководитель техотделов
+            </div>
+          </div>
 
-        <div class="ms-hero__actions">
-          <a href="#contacts" class="ms-btn ms-btn--primary">Обсудить задачу</a>
-          <a href="https://t.me/USERNAME" target="_blank" class="ms-btn ms-btn--ghost">
-            Написать в Telegram
+          <h1 class="ms-hero__title">
+            Технический партнёр
+            <span>для онлайн-школ и запусков</span>
+          </h1>
+
+          <p class="ms-hero__lead">
+            Собираю и сопровождаю систему под ваш продукт: воронки на GetCourse,
+            кастомные кабинеты, чат-боты и аналитику — так, чтобы команда видела цифры,
+            а участники попадали туда, куда нужно.
+          </p>
+
+          <ul class="ms-hero__bullets">
+            <li>Техническое сопровождение запусков и постоянных воронок</li>
+            <li>Кастомная верстка блоков на HTML/CSS/JS (Tilda, GetCourse)</li>
+            <li>Чат-боты (Telegram / WhatsApp) с интеграцией в CRM и таблицы</li>
+            <li>Схемы процессов, регламенты и отчётность для руководителя</li>
+          </ul>
+
+          <div class="ms-hero__actions">
+            <a href="https://t.me/into_fm" target="_blank" class="ms-btn ms-btn--primary">
+              Написать в Telegram
+            </a>
+            <a
+              href="https://wa.me/79687384636"
+              target="_blank"
+              class="ms-btn ms-btn--ghost"
+            >
+              Связаться в WhatsApp
+            </a>
+          </div>
+
+          <div class="ms-hero__meta">
+            <span>Текущий фокус:</span> онлайн-школы, клубы и образовательные проекты,
+            которым нужно вырастить систему, а не просто «настроить одно письмо».
+          </div>
+        </div>
+
+        <aside class="ms-hero__panel">
+          <div class="ms-hero-card">
+            <div class="ms-hero-card__header">
+              <span class="ms-chip ms-chip--green">режим</span>
+              <span class="ms-chip">hands-on tech lead</span>
+            </div>
+            <h2 class="ms-hero-card__title">Что получаете со мной</h2>
+            <ul class="ms-hero-card__list">
+              <li><span>Внятная схема воронки, а не хаос из рассылок и ботов</span></li>
+              <li><span>Прозрачный путь: заявка → оплата → доступ → сопровождение</span></li>
+              <li><span>Согласованные регламенты для команды и техспецов</span></li>
+              <li><span>Отчёты по ключевым метрикам без «потерянных» данных</span></li>
+            </ul>
+            <div class="ms-hero-card__footer">
+              <span class="ms-hero-card__note">
+                Формат работы — от разовых задач до долгосрочного сопровождения запуска и продукта.
+              </span>
+            </div>
+          </div>
+
+          <div class="ms-hero-stack">
+            <div class="ms-hero-stack__label">Инструменты, с которыми работаю</div>
+            <div class="ms-hero-stack__chips">
+              <span class="ms-chip">GetCourse</span>
+              <span class="ms-chip">Tilda</span>
+              <span class="ms-chip">Telegram-боты</span>
+              <span class="ms-chip">WhatsApp-боты</span>
+              <span class="ms-chip">Google Sheets / аналитика</span>
+              <span class="ms-chip">HTML / CSS / JS</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="ms-section" id="services">
+      <div class="ms-container">
+        <div class="ms-section__head">
+          <h2>Техническое сопровождение проектов</h2>
+          <p>
+            Вхожу в проект как технический партнёр: от проектирования воронки до стабильной работы
+            и понятных цифр по каждому этапу.
+          </p>
+        </div>
+
+        <div class="ms-grid ms-grid--3">
+          <article class="ms-card ms-card--gradient">
+            <div class="ms-card__tag">GetCourse / LMS</div>
+            <h3 class="ms-card__title">Воронки и личные кабинеты</h3>
+            <p class="ms-card__text">
+              Проектирую и собираю воронки: вебинары, марафоны, клубы, автоворонки. Настраиваю кабинеты и
+              страницы курса, чтобы путь участника был логичным и предсказуемым.
+            </p>
+            <ul class="ms-list">
+              <li>Схемы и логика воронок под ваши цели</li>
+              <li>Кастомная верстка блоков на HTML/CSS/JS</li>
+              <li>Оплаты, доступы, статусы, письма и триггеры</li>
+              <li>Аналитика по шагам воронки и группам пользователей</li>
+            </ul>
+          </article>
+
+          <article class="ms-card ms-card--border">
+            <div class="ms-card__tag">Чат-боты</div>
+            <h3 class="ms-card__title">Telegram / WhatsApp</h3>
+            <p class="ms-card__text">
+              Строю ботов вокруг задач: запуск, прогрев, клуб, допродажи. Важно не количество веток,
+              а понятная логика и корректные данные в системе.
+            </p>
+            <ul class="ms-list">
+              <li>Сценарии: пути, сегменты, триггеры</li>
+              <li>Интеграция с GetCourse и таблицами</li>
+              <li>Синхронизация оплат и доступов</li>
+              <li>Сервисная коммуникация: напоминания, статусы, чек-листы</li>
+            </ul>
+          </article>
+
+          <article class="ms-card ms-card--border">
+            <div class="ms-card__tag">Сайты и интерфейсы</div>
+            <h3 class="ms-card__title">Современная верстка</h3>
+            <p class="ms-card__text">
+              Создаю и дорабатываю интерфейсы так, чтобы они были удобны и для пользователей,
+              и для команды: от лендингов до внутренних страниц кабинета.
+            </p>
+            <ul class="ms-list">
+              <li>Лендинги на Tilda и вёрстка в GetCourse</li>
+              <li>Кастомные интерфейсные элементы на чистом HTML/CSS/JS</li>
+              <li>Аккуратная адаптивная вёрстка под разные экраны</li>
+              <li>Подключение аналитики, пикселей и событий</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CASES -->
+    <section class="ms-section ms-section--dim" id="cases">
+      <div class="ms-container">
+        <div class="ms-section__head ms-section__head--row">
+          <div>
+            <h2>Проекты и кейсы</h2>
+            <p>
+              Ниже — формат, в котором я разбираю проекты: кратко о задаче, решении и цифрах.
+              По запросу могу показать релевантные кейсы под вашу нишу.
+            </p>
+          </div>
+          <a href="https://t.me/into_fm" target="_blank" class="ms-link">
+            Запросить кейс под ваш запрос →
           </a>
         </div>
 
-        <div class="ms-hero__note">
-          <span>Опыт:</span> 5,5 лет техспец • 1 год — руководитель агентства техспецов •
-          2 года — руководитель технических отделов
+        <div class="ms-grid ms-grid--3">
+          <article class="ms-card ms-card--case">
+            <div class="ms-card__case-label">Кейс для онлайн-школы</div>
+            <h3 class="ms-card__title">Пересборка воронки вебинара</h3>
+            <p class="ms-card__text">
+              Задача: систематизировать воронку, убрать потери заявок и выровнять доступы к продукту.
+            </p>
+            <ul class="ms-list ms-list--compact">
+              <li>Схема: реклама → регистрация → прогрев → вебинар → допродажи</li>
+              <li>Новая структура страниц и писем в GetCourse</li>
+              <li>Единая аналитика по этапам воронки</li>
+            </ul>
+            <p class="ms-card__note">
+              Тут позже можно будет добавить реальные цифры конверсии и выручки.
+            </p>
+          </article>
+
+          <article class="ms-card ms-card--case">
+            <div class="ms-card__case-label">Кейс по чат-боту</div>
+            <h3 class="ms-card__title">Бот как ядро маршрута пользователя</h3>
+            <p class="ms-card__text">
+              Задача: собрать рассыпанный маршрут в один сценарий в боте и синхронизировать статусы в CRM.
+            </p>
+            <ul class="ms-list ms-list--compact">
+              <li>Сегментация по интересу и статусу участия</li>
+              <li>Интеграция с GetCourse и Google Sheets</li>
+              <li>Автонапоминания и сервисные сообщения</li>
+            </ul>
+            <p class="ms-card__note">
+              Здесь можно будет показать диаграмму переходов и точки роста.
+            </p>
+          </article>
+
+          <article class="ms-card ms-card--case">
+            <div class="ms-card__case-label">Кейс по верстке</div>
+            <h3 class="ms-card__title">Кастомные блоки под бренд</h3>
+            <p class="ms-card__text">
+              Задача: уйти от «типовой» верстки конструктора и сделать интерфейс, который ощущается
+              как продукт бренда.
+            </p>
+            <ul class="ms-list ms-list--compact">
+              <li>Собственные компоненты на HTML/CSS/JS</li>
+              <li>Акцент на адаптив и UX, а не только на «красиво»</li>
+              <li>Согласование с дизайном и командой запуска</li>
+            </ul>
+            <p class="ms-card__note">
+              Здесь можно будет разместить галерею или ссылку на живой проект.
+            </p>
+          </article>
         </div>
       </div>
+    </section>
 
-      <div class="ms-hero__side">
-        <div class="ms-hero__card">
-          <h3>Кому я подхожу</h3>
-          <ul>
-            <li>Школам, у которых «горит запуск» и нужна техподдержка</li>
-            <li>Проектам, где уже есть оборот и хочется порядка в технике</li>
-            <li>Экспертам, уставшим от фрилансеров, которые пропадают</li>
-          </ul>
+    <!-- SKILLS -->
+    <section class="ms-section" id="skills">
+      <div class="ms-container">
+        <div class="ms-section__head">
+          <h2>Что у меня под капотом</h2>
+          <p>Сочетаю взгляд техруководителя и навыки практикующего техспеца.</p>
         </div>
 
-        <div class="ms-hero__card ms-hero__card--accent">
-          <h3>Что беру на себя</h3>
-          <ul>
-            <li>Воронки: регистрация → прогрев → оплата → доступы</li>
-            <li>Согласование логики и тесты перед запуском</li>
-            <li>Документация, чек-листы и понятные отчёты</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- БЛОК: КОМУ И ЧЕМ ПОМОГАЮ -->
-  <section class="ms-section" id="who">
-    <div class="ms-container">
-      <div class="ms-section__head">
-        <h2>Кому и чем я помогаю</h2>
-        <p>Поддерживаю онлайн-школы и экспертов на всех этапах — от первого запуска до стабильной системы.</p>
-      </div>
-
-      <div class="ms-grid ms-grid--3">
-        <div class="ms-card">
-          <div class="ms-card__title">Онлайн-школы</div>
-          <p class="ms-card__text">
-            Строю и сопровождаю сложные воронки: вебинары, марафоны, автоворонки, клубы.
-            Забочусь, чтобы заявки не терялись, а ученики попадали куда нужно.
-          </p>
-        </div>
-
-        <div class="ms-card">
-          <div class="ms-card__title">Эксперты и личные бренды</div>
-          <p class="ms-card__text">
-            Убираю технический хаос и собираю всё в понятную систему: сайт, личный кабинет,
-            оплату, доступы, уведомления и аналитику.
-          </p>
-        </div>
-
-        <div class="ms-card">
-          <div class="ms-card__title">Агентства и продюсеры</div>
-          <p class="ms-card__text">
-            Помогаю выстроить техпроцессы: задачи, регламенты, стандарты, отчётность для команды
-            техспецов и менеджеров.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- УСЛУГИ -->
-  <section class="ms-section ms-section--shade" id="services">
-    <div class="ms-container">
-      <div class="ms-section__head">
-        <h2>Что конкретно я делаю</h2>
-        <p>Ниже базовый список. Под ваш проект собираем индивидуальный стек.</p>
-      </div>
-
-      <div class="ms-grid ms-grid--2">
-        <div class="ms-card ms-card--border">
-          <div class="ms-card__tag">GetCourse / LMS</div>
-          <div class="ms-card__title">Воронки и личные кабинеты</div>
-          <ul class="ms-list">
-            <li>Настройка и оптимизация воронок продаж и онбординга</li>
-            <li>Страницы регистрации, оплаты, «Спасибо», личные кабинеты</li>
-            <li>Кастомизация через HTML/CSS/JS без вмешательства в сервер</li>
-            <li>Настройка рассылок, сегментации и триггеров</li>
-          </ul>
-        </div>
-
-        <div class="ms-card ms-card--border">
-          <div class="ms-card__tag">Чат-боты</div>
-          <div class="ms-card__title">Telegram / WhatsApp / другие</div>
-          <ul class="ms-list">
-            <li>Проработка логики: ветки, теги, сегменты, авто-серии</li>
-            <li>Интеграции с GetCourse и таблицами (оплаты, статусы, заявки)</li>
-            <li>Запуски марафонов и интенсивов через ботов</li>
-            <li>Поддержка и доработка существующих ботов</li>
-          </ul>
-        </div>
-
-        <div class="ms-card ms-card--border">
-          <div class="ms-card__tag">Сайты</div>
-          <div class="ms-card__title">Tilda и кастомные решения</div>
-          <ul class="ms-list">
-            <li>Продающие лендинги под запуск или постоянную воронку</li>
-            <li>Кастомные блоки на HTML/CSS/JS под нужный дизайн</li>
-            <li>Подключение аналитики и пикселей</li>
-            <li>Тестирование форм, оплат, интеграций</li>
-          </ul>
-        </div>
-
-        <div class="ms-card ms-card--border">
-          <div class="ms-card__tag">Системность</div>
-          <div class="ms-card__title">Техпроцессы и аналитика</div>
-          <ul class="ms-list">
-            <li>Регламенты и чек-листы для запуска и техподдержки</li>
-            <li>Отчётность по воронке: от клика до оплаты</li>
-            <li>Контроль корректности данных и UTM-меток</li>
-            <li>Настройка дашбордов в таблицах</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ПРЕИМУЩЕСТВА -->
-  <section class="ms-section" id="benefits">
-    <div class="ms-container">
-      <div class="ms-section__head">
-        <h2>Почему со мной удобно работать</h2>
-      </div>
-
-      <div class="ms-grid ms-grid--3">
-        <div class="ms-card ms-card--soft">
-          <div class="ms-card__title">Опыт системы, а не «разового фрилансера»</div>
-          <p class="ms-card__text">
-            5,5 лет в технике онлайн-школ, 1 год — руководитель агентства техспецов,
-            2 года — руководитель технических отделов. Понимаю не только кнопки, но и процессы.
-          </p>
-        </div>
-
-        <div class="ms-card ms-card--soft">
-          <div class="ms-card__title">Говорю с вами на «человеческом языке»</div>
-          <p class="ms-card__text">
-            Перевожу технические детали в понятные решения для руководителя:
-            что делаем, зачем, к какому результату это ведёт.
-          </p>
-        </div>
-
-        <div class="ms-card ms-card--soft">
-          <div class="ms-card__title">Структура и порядок</div>
-          <p class="ms-card__text">
-            Документация, схемы воронок, чек-листы, сервисные письма —
-            чтобы любой член команды понимал, как всё устроено.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- КЕЙСЫ -->
-  <section class="ms-section ms-section--shade" id="cases">
-    <div class="ms-container">
-      <div class="ms-section__head ms-section__head--row">
-        <div>
-          <h2>Кейсы и примеры проектов</h2>
-          <p>Скоро здесь появятся подробные разборы проектов: воронки, боты, кастомизация кабинетов.</p>
-        </div>
-        <a href="#contacts" class="ms-link">Хочу спросить о похожем кейсе →</a>
-      </div>
-
-      <div class="ms-grid ms-grid--3">
-        <div class="ms-card ms-card--dashed">
-          <div class="ms-card__title">Кейс 1</div>
-          <p class="ms-card__text">
-            Здесь будет кейс про настройку воронки и увеличение конверсии в оплату.
-          </p>
-          <div class="ms-card__note">Скоро опубликую детали</div>
-        </div>
-
-        <div class="ms-card ms-card--dashed">
-          <div class="ms-card__title">Кейс 2</div>
-          <p class="ms-card__text">
-            Здесь будет кейс про чат-бот и автоматизацию маршрута клиента.
-          </p>
-          <div class="ms-card__note">Скоро опубликую детали</div>
-        </div>
-
-        <div class="ms-card ms-card--dashed">
-          <div class="ms-card__title">Кейс 3</div>
-          <p class="ms-card__text">
-            Здесь будет кейс про кастомизацию личного кабинета и аналитику.
-          </p>
-          <div class="ms-card__note">Скоро опубликую детали</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- КАК Я РАБОТАЮ -->
-  <section class="ms-section" id="process">
-    <div class="ms-container">
-      <div class="ms-section__head">
-        <h2>Как мы работаем</h2>
-      </div>
-
-      <div class="ms-steps">
-        <div class="ms-step">
-          <div class="ms-step__num">1</div>
-          <div class="ms-step__body">
-            <div class="ms-step__title">Созвон / переписка</div>
-            <p>Разбираем задачу, текущую систему и желаемый результат. Фиксируем точки ответственности.</p>
+        <div class="ms-skills">
+          <div class="ms-skills__column">
+            <h3 class="ms-skills__title">Технологии и платформы</h3>
+            <div class="ms-tags">
+              <span class="ms-tag">GetCourse</span>
+              <span class="ms-tag">Tilda</span>
+              <span class="ms-tag">HTML5</span>
+              <span class="ms-tag">CSS3 / Flex / Grid</span>
+              <span class="ms-tag">JavaScript (frontend)</span>
+              <span class="ms-tag">Telegram / WhatsApp-боты</span>
+              <span class="ms-tag">Google Sheets / Apps Script</span>
+              <span class="ms-tag">UTM / аналитика</span>
+            </div>
           </div>
-        </div>
-
-        <div class="ms-step">
-          <div class="ms-step__num">2</div>
-          <div class="ms-step__body">
-            <div class="ms-step__title">Схема и план</div>
-            <p>Рисую карту воронки, список задач и согласовываю приоритеты. Вы понимаете, что, когда и кем делается.</p>
-          </div>
-        </div>
-
-        <div class="ms-step">
-          <div class="ms-step__num">3</div>
-          <div class="ms-step__body">
-            <div class="ms-step__title">Реализация и тесты</div>
-            <p>Настраиваю всё, прогоняю тесты, исправляю узкие места до запуска на реальную аудиторию.</p>
-          </div>
-        </div>
-
-        <div class="ms-step">
-          <div class="ms-step__num">4</div>
-          <div class="ms-step__body">
-            <div class="ms-step__title">Запуск и поддержка</div>
-            <p>Сопровождаю запуск, снимаю показатели, при необходимости дорабатываю и масштабирую.</p>
+          <div class="ms-skills__column">
+            <h3 class="ms-skills__title">Как я думаю о задаче</h3>
+            <ul class="ms-list">
+              <li>Сначала схема и точки измерения, потом реализация.</li>
+              <li>Сопровождение проекта, а не разовый «пожарный» фикс.</li>
+              <li>Чёткие договорённости: что делаем, в какие сроки, как измеряем.</li>
+              <li>Документация и регламенты, чтобы система жила дольше одного запуска.</li>
+            </ul>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ФОРМАТЫ РАБОТЫ -->
-  <section class="ms-section ms-section--shade" id="formats">
-    <div class="ms-container">
-      <div class="ms-section__head">
-        <h2>Форматы работы</h2>
-        <p>Подберём формат под ваш объём задач и этап проекта.</p>
-      </div>
-
-      <div class="ms-grid ms-grid--3">
-        <div class="ms-card ms-card--pricing">
-          <div class="ms-card__tag">Разовый запрос</div>
-          <div class="ms-card__title">Настройка под задачу</div>
-          <p class="ms-card__text">
-            Разовая настройка воронки, бота, лендинга или отчётности.
-          </p>
-          <ul class="ms-list ms-list--compact">
-            <li>Аудит задачи</li>
-            <li>Реализация и тест</li>
-            <li>Краткая инструкция по итогам</li>
-          </ul>
-          <div class="ms-card__price">Стоимость — по запросу</div>
-          <a href="#contacts" class="ms-btn ms-btn--outline">Обсудить задачу</a>
+    <!-- PROCESS -->
+    <section class="ms-section ms-section--dim" id="process">
+      <div class="ms-container">
+        <div class="ms-section__head">
+          <h2>Как строю работу с проектом</h2>
         </div>
 
-        <div class="ms-card ms-card--pricing ms-card--pricing-main">
-          <div class="ms-card__tag">Оптимально</div>
-          <div class="ms-card__title">Сопровождение запуска</div>
-          <p class="ms-card__text">
-            Беру на себя техническую часть одного запуска или серии запусков.
-          </p>
-          <ul class="ms-list ms-list--compact">
-            <li>Схема воронки и план работ</li>
-            <li>Настройка всех технических блоков</li>
-            <li>Тестирование и поддержка во время запуска</li>
-          </ul>
-          <div class="ms-card__price">Стоимость — по запросу</div>
-          <a href="#contacts" class="ms-btn ms-btn--primary">Запросить предложение</a>
-        </div>
-
-        <div class="ms-card ms-card--pricing">
-          <div class="ms-card__tag">Долгосрок</div>
-          <div class="ms-card__title">Техруководство и системность</div>
-          <p class="ms-card__text">
-            Регулярное ведение техчасти проекта и развитие системы.
-          </p>
-          <ul class="ms-list ms-list--compact">
-            <li>Планирование техработ на месяц</li>
-            <li>Контроль показателей и отчётность</li>
-            <li>Развитие воронок и автоматизаций</li>
-          </ul>
-          <div class="ms-card__price">Условия — индивидуально</div>
-          <a href="#contacts" class="ms-btn ms-btn--outline">Обсудить формат</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- КОНТАКТЫ -->
-  <section class="ms-section ms-section--contacts" id="contacts">
-    <div class="ms-container ms-contacts">
-      <div class="ms-contacts__content">
-        <h2>Расскажите о своём проекте</h2>
-        <p>
-          Напишите, на какой платформе работает ваша школа, какие задачи стоят
-          и на какой результат вы ориентируетесь. Я предложу вариант решения и формат работы.
-        </p>
-
-        <div class="ms-contacts__items">
-          <div class="ms-contacts__item">
-            <div class="ms-contacts__label">Telegram</div>
-            <a href="https://t.me/USERNAME" target="_blank" class="ms-contacts__value">@USERNAME</a>
+        <div class="ms-steps">
+          <div class="ms-step">
+            <div class="ms-step__num">01</div>
+            <div class="ms-step__body">
+              <h3 class="ms-step__title">Диагностика и запрос</h3>
+              <p>
+                Фиксируем, что у вас есть сейчас: платформа, воронки, бот, команда. Определяем цель —
+                что должно измениться для вас и для пользователей.
+              </p>
+            </div>
           </div>
-          <div class="ms-contacts__item">
-            <div class="ms-contacts__label">Email</div>
-            <a href="mailto:youremail@example.com" class="ms-contacts__value">youremail@example.com</a>
+
+          <div class="ms-step">
+            <div class="ms-step__num">02</div>
+            <div class="ms-step__body">
+              <h3 class="ms-step__title">Схема и дорожная карта</h3>
+              <p>
+                Собираю карту процессов и список задач. Вы видите, какие блоки будут созданы или
+                пересобраны и в какой последовательности.
+              </p>
+            </div>
+          </div>
+
+          <div class="ms-step">
+            <div class="ms-step__num">03</div>
+            <div class="ms-step__body">
+              <h3 class="ms-step__title">Реализация и тестирование</h3>
+              <p>
+                Настраиваю воронки, ботов, страницы, аналитику. Прогоняем тесты и закрываем узкие места
+                до выхода на реальную аудиторию.
+              </p>
+            </div>
+          </div>
+
+          <div class="ms-step">
+            <div class="ms-step__num">04</div>
+            <div class="ms-step__body">
+              <h3 class="ms-step__title">Сопровождение и развитие</h3>
+              <p>
+                Сопровождаю запуск или постоянную воронку, смотрю на цифры, предлагаем улучшения и
+                фиксирую решения в документации.
+              </p>
+            </div>
           </div>
         </div>
-
-        <p class="ms-contacts__hint">
-          Можно сразу отправить голосовое сообщение или текст с описанием задачи — так я быстрее предложу решение.
-        </p>
       </div>
+    </section>
 
-      <div class="ms-contacts__form">
-        <!-- Здесь можно вставить стандартную форму Тильды, а блок оставить как фон -->
-        <div class="ms-contacts__form-placeholder">
-          <div class="ms-contacts__form-title">Форма заявки</div>
-          <p>Здесь будет форма (имя, контакт, комментарий), если ты её добавишь. Для GitHub Pages можно использовать формы сервисов вроде Tally/Notion/Google Forms.</p>
+    <!-- CONTACTS -->
+    <section class="ms-section ms-section--contacts" id="contacts">
+      <div class="ms-container ms-contacts">
+        <div class="ms-contacts__content">
+          <h2>Давайте обсудим ваш проект</h2>
+          <p>
+            Напишите, чем занимается ваша школа, на какой платформе вы сейчас и какие задачи стоят
+            на ближайшие 1–3 месяца. Я отвечу, насколько могу быть полезен и какой формат работы предложу.
+          </p>
+
+          <div class="ms-contacts__items">
+            <div class="ms-contacts__item">
+              <div class="ms-contacts__label">Telegram</div>
+              <a href="https://t.me/into_fm" target="_blank" class="ms-contacts__value">@into_fm</a>
+            </div>
+            <div class="ms-contacts__item">
+              <div class="ms-contacts__label">WhatsApp</div>
+              <a href="https://wa.me/79687384636" target="_blank" class="ms-contacts__value">
+                +7&nbsp;968&nbsp;738-46-36
+              </a>
+            </div>
+          </div>
+
+          <p class="ms-contacts__hint">
+            Можно коротко: «Вот ссылка на проект, вот задача и срок». Голосовые — тоже ок.
+          </p>
+        </div>
+
+        <div class="ms-contacts__panel">
+          <div class="ms-contacts__panel-inner">
+            <div class="ms-contacts__badge-row">
+              <span class="ms-chip ms-chip--green">готов к диалогу</span>
+              <span class="ms-chip">RU / EN</span>
+            </div>
+            <p class="ms-contacts__text">
+              Часто начинаем с небольшого блока задач: привести в порядок одну воронку, собрать
+              бота или структурировать аналитику. Дальше — по результатам.
+            </p>
+            <ul class="ms-list ms-list--compact">
+              <li>Можно написать в любое время — отвечу в рабочие часы.</li>
+              <li>На первом контакте не продаю, а разбираюсь в задаче.</li>
+              <li>Если не подойду по формату — честно скажу об этом.</li>
+            </ul>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
-  <!-- ПОДВАЛ -->
+  <!-- FOOTER -->
   <footer class="ms-footer">
     <div class="ms-container ms-footer__inner">
       <div class="ms-footer__left">
         © <span class="ms-footer__year">2025</span> Михаил Сорокин
       </div>
       <div class="ms-footer__right">
-        Техподдержка онлайн-школ • GetCourse • Tilda • чат-боты • интеграции
+        Техническое сопровождение онлайн-школ • GetCourse • Tilda • чат-боты • интеграции
       </div>
     </div>
   </footer>
